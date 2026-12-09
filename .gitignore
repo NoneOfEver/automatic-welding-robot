@@ -1,0 +1,8 @@
+.DS_Store
+
+# Local Qt Creator settings and generated files in the SDK examples.
+/tests/**/*.pro.user
+/tests/**/*.pro.user.*
+/tests/**/Makefile
+/tests/**/ui_mainwindow.h
+/tests/**/mainwindow.cpp.nt3195
